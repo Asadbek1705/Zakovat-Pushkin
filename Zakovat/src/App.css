@@ -1,0 +1,113 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: #10142b;
+  color: #fff;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.page {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+h1 {
+  font-size: 72px;
+  line-height: 1.05;
+  margin: 0 0 16px;
+  color: #ffc857;
+}
+.card {
+  background: #1b2142;
+  border-radius: 16px;
+  padding: 28px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th,
+td {
+  text-align: left;
+  padding: 14px 8px;
+  border-bottom: 1px solid #313861;
+}
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.button {
+  display: inline-block;
+  padding: 14px 24px;
+  background: #ffc857;
+  color: #10142b;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.filters button {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid #ffc857;
+  border-radius: 8px;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+.filters button.active {
+  background: #ffc857;
+  color: #10142b;
+}
+
+/* Адаптация для телефона */
+@media (max-width: 600px) {
+  .page {
+    padding: 16px;
+    gap: 32px;
+  }
+  h1 {
+    font-size: 40px;
+  }
+  .columns {
+    grid-template-columns: 1fr;
+  }
+  .card {
+    padding: 16px;
+  }
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.brand img {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+}
