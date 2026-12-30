@@ -2,47 +2,49 @@ import { useState } from "react";
 import "./App.css";
 
 // 1. Меняй только эти строки и списки
-const FORM_URL = "PASTE_YOUR_FORM_LINK_HERE";
+const FORM_URL =
+  "https://docs.google.com/forms/d/e/1FAIpQLSea1D5HChbm0zDuFto5TBKn-VfHrvopkSNgBDpVgf5zBGxvAw/viewform?usp=publish-editor";
 const NEXT_GAME = "Date and room: coming soon";
 
 const teams = [
-  { name: "[Team 9-1]", grade: 9, points: 0 },
-  { name: "[Team 9-2]", grade: 9, points: 0 },
-  { name: "[Team 9-3]", grade: 9, points: 0 },
-  { name: "[Team 9-4]", grade: 9, points: 0 },
-  { name: "[Team 9-5]", grade: 9, points: 0 },
-  { name: "[Team 9-6]", grade: 9, points: 0 },
-  { name: "[Team 9-7]", grade: 9, points: 0 },
-  { name: "[Team 9-8]", grade: 9, points: 0 },
-  { name: "[Team 9-9]", grade: 9, points: 0 },
-  { name: "[Team 9-10]", grade: 9, points: 0 },
+  { name: "Everest", grade: 9, points: 22 },
+  { name: "Odyssey", grade: 9, points: 21 },
+  { name: "Pi", grade: 9, points: 21 },
+  { name: "Shanghai", grade: 9, points: 20 },
+  { name: "Qaraqalpaqs", grade: 9, points: 19 },
+  { name: "Ragnaryok", grade: 9, points: 19 },
+  { name: "D.O.S.T", grade: 9, points: 17 },
+  { name: "Forza", grade: 9, points: 17 },
+  { name: "Universe Bounty", grade: 19, points: 16 },
+  { name: "Aasgard", grade: 9, points: 15 },
 
-  { name: "[Team 10-1]", grade: 10, points: 0 },
-  { name: "[Team 10-2]", grade: 10, points: 0 },
-  { name: "[Team 10-3]", grade: 10, points: 0 },
-  { name: "[Team 10-4]", grade: 10, points: 0 },
-  { name: "[Team 10-5]", grade: 10, points: 0 },
-  { name: "[Team 10-6]", grade: 10, points: 0 },
-  { name: "[Team 10-7]", grade: 10, points: 0 },
-  { name: "[Team 10-8]", grade: 10, points: 0 },
-  { name: "[Team 10-9]", grade: 10, points: 0 },
-  { name: "[Team 10-10]", grade: 10, points: 0 },
+  { name: "Imperial", grade: 10, points: 25 },
+  { name: "Montana", grade: 10, points: 25 },
+  { name: "Charms", grade: 10, points: 22 },
+  { name: "Academics", grade: 10, points: 20 },
+  { name: "Limitless", grade: 10, points: 19 },
+  { name: "Success Gates", grade: 10, points: 18 },
+  { name: "Titanic", grade: 10, points: 17 },
+  { name: "Money", grade: 10, points: 17 },
+  { name: "AirJordans", grade: 10, points: 16 },
+  { name: "Guitarists", grade: 10, points: 16 },
 
-  { name: "[Team 11-1]", grade: 11, points: 0 },
-  { name: "[Team 11-2]", grade: 11, points: 0 },
-  { name: "[Team 11-3]", grade: 11, points: 0 },
-  { name: "[Team 11-4]", grade: 11, points: 0 },
-  { name: "[Team 11-5]", grade: 11, points: 0 },
-  { name: "[Team 11-6]", grade: 11, points: 0 },
-  { name: "[Team 11-7]", grade: 11, points: 0 },
-  { name: "[Team 11-8]", grade: 11, points: 0 },
-  { name: "[Team 11-9]", grade: 11, points: 0 },
-  { name: "[Team 11-10]", grade: 11, points: 0 },
+  { name: "Villians", grade: 11, points: 29 },
+  { name: "Apple", grade: 11, points: 28 },
+  { name: "Guardians", grade: 11, points: 25 },
+  { name: "MITtens", grade: 11, points: 22 },
+  { name: "Ninja Turtles", grade: 11, points: 21 },
+  { name: "Kilometres", grade: 11, points: 20 },
+  { name: "Muynaq", grade: 11, points: 20 },
+  { name: "Tahyatash", grade: 11, points: 19 },
+  { name: "Brawlers", grade: 11, points: 19 },
+  { name: "Skittles", grade: 11, points: 18 },
 ];
 
 const games = [
-  { title: "Round 1", date: "[date]", winner: "[team]" },
-  { title: "Round 2", date: "[date]", winner: "[team]" },
+  { title: "Round 1", date: "12.11.2026", winner: "Everest" },
+  { title: "Round 2", date: "29.11.2026", winner: "Imperials" },
+  { title: "Round 3", date: "5.12.2026", winner: "Villians" },
 ];
 
 function App() {
